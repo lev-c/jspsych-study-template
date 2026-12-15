@@ -1,0 +1,20 @@
+# PARTICIPANT DATA: never commit
+data/*
+!data/raw/
+data/raw/*
+!data/raw/.gitkeep
+*.csv
+# Test output
+study/test/output/
+# Secrets and tooling
+.env
+.env.*
+node_modules/
+.vercel/
+# Editor/OS
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+# Claude local settings
+.claude/settings.local.json

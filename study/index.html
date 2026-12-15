@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <!-- Keep this title neutral: participants see it in the browser tab. -->
+  <title>Study</title>
+  <link rel="stylesheet" href="lib/jspsych.css">
+  <link rel="stylesheet" href="css/study.css">
+  <script src="lib/jspsych.min.js"></script>
+  <script src="lib/plugin-html-button-response.min.js"></script>
+  <script src="lib/plugin-survey-likert.min.js"></script>
+  <script src="lib/plugin-survey-multi-choice.min.js"></script>
+  <script src="lib/plugin-survey-multi-select.min.js"></script>
+  <script src="lib/plugin-survey-text.min.js"></script>
+  <script src="lib/plugin-html-slider-response.min.js"></script>
+  <script src="lib/plugin-browser-check.min.js"></script>
+  <script src="lib/extension-pipe.min.js"></script>
+  <!-- More plugins: run "node tools/add-plugin.js <plugin-name>" and add a <script> line here. -->
+</head>
+<body>
+  <!-- Filled only in simulation mode (?simulate=...), read by test/run-simulation.js -->
+  <pre id="sim-output" hidden></pre>
+  <script>
+    // Records the first JavaScript error so the automated tests can report it (test/run-simulation.js, tools/screenshots.js).
+    (() => {
+      const note = (msg) => { const o = document.getElementById("sim-output"); if (!o.dataset.error) o.dataset.error = msg; };
+      window.addEventListener("error", (e) => note(`${e.message} (${String(e.filename).split("/").pop()}:${e.lineno})`));
+      window.addEventListener("unhandledrejection", (e) => note(String((e.reason && (e.reason.stack || e.reason.message)) || e.reason).split("\n").slice(0, 2).join(" ")));
+    })();
+  </script>
+  <!-- Order matters. config -> materials -> design-helpers -> study (design) -> engine (starts the study) -->
+  <script src="js/config.js"></script>
+  <script src="js/materials.js"></script>
+  <script src="js/design-helpers.js"></script>
+  <script src="js/study.js"></script>
+  <script src="js/engine.js"></script>
+</body>
+</html>

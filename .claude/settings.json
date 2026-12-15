@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node tools/*)",
+      "Bash(node study/test/*)",
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(ls*)",
+      "PowerShell(node tools/*)",
+      "PowerShell(node study/test/*)",
+      "PowerShell(git status*)",
+      "PowerShell(git diff*)",
+      "PowerShell(git log*)",
+      "PowerShell(ls*)"
+    ],
+    "ask": [
+      "Bash(git commit*)",
+      "Bash(git push*)",
+      "Bash(gh *)",
+      "Bash(vercel *)",
+      "PowerShell(git commit*)",
+      "PowerShell(git push*)",
+      "PowerShell(gh *)",
+      "PowerShell(vercel *)",
+      "Bash(vercel)",
+      "Bash(npx vercel*)",
+      "PowerShell(vercel)",
+      "PowerShell(npx vercel*)"
+    ]
+  }
+}

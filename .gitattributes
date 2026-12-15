@@ -1,0 +1,7 @@
+# Text files are stored with LF line endings on every system (avoids line-ending warnings on Windows).
+* text=auto eol=lf
+# Vendored jsPsych files: keep byte-for-byte as copied
+study/lib/** -text
+*.webp binary
+*.png binary
+*.jpg binary
