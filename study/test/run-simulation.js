@@ -1,7 +1,7 @@
 // Automated test: runs EVERY condition through jsPsych's "data-only" simulation in headless Chrome/Edge and
 // checks the recorded data (generic checks here + study-specific checks in test/checks.js).
 // Run from the project root:   node study/test/run-simulation.js
-// Optional: CHROME="path/to/chrome.exe" node study/test/run-simulation.js
+// Browser: see tools/find-browser.js (the CHROME environment variable overrides it).
 const { execFileSync } = require("child_process");
 const fs = require("fs");
 const os = require("os");
@@ -10,15 +10,9 @@ const { pathToFileURL } = require("url");
 const vm = require("vm");
 const check = require("./checks.js");
 
-const CHROME = process.env.CHROME || [
-  "C:/Program Files/Google/Chrome/Application/chrome.exe",
-  "C:/Program Files (x86)/Google/Chrome/Application/chrome.exe",
-  "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
-  "C:/Program Files/Microsoft/Edge/Application/msedge.exe",
-  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
-  "/usr/bin/google-chrome", "/usr/bin/chromium", "/usr/bin/chromium-browser",
-].find((p) => fs.existsSync(p));
-if (!CHROME) { console.error("No Chrome/Edge found. Set the CHROME environment variable to its path."); process.exit(2); }
+const { findBrowser, NOT_FOUND } = require("../../tools/find-browser.js");
+const CHROME = findBrowser();
+if (!CHROME) { console.error(NOT_FOUND); process.exit(2); }
 
 const root = path.resolve(__dirname, "..");
 const indexUrl = pathToFileURL(path.join(root, "index.html")).href;
@@ -76,7 +70,7 @@ const N = probe.n;
 if (!N) {
   cleanup();
   console.error("Could not read the number of conditions: the study did not start." +
-    (probe.error ? `\nJavaScript error: ${probe.error}` : " Open the study in a browser and look at the console (F12)."));
+    (probe.error ? `\nJavaScript error: ${probe.error}` : " Open the study in a browser and look at the console (F12; on a Mac Cmd+Option+J)."));
   process.exit(1);
 }
 

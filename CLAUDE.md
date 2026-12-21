@@ -28,7 +28,7 @@ expert in their own field (design, measures, statistics) and a beginner with the
 | `study/css/study.css` | Styles for test mode and the local start screen only; jsPsych's default look otherwise. Add styles only when the protocol needs them. |
 | `study/lib/` | Vendored jsPsych (MIT). Add plugins with `node tools/add-plugin.js`. |
 | `study/test/` | `run-simulation.js` (generic) + `checks.js` (study-specific; update with the study). |
-| `tools/` | `setup-check.js`, `serve.js` (local server), `screenshots.js` (clicks through in test mode, screenshots every screen), `add-plugin.js`, `combine-data.js`. |
+| `tools/` | `setup-check.js`, `serve.js` (local server), `screenshots.js` (clicks through in test mode, screenshots every screen), `add-plugin.js`, `combine-data.js`, `find-browser.js` (which Chrome/Edge the tests use). |
 | `data/` | Downloaded participant data. **Git-ignored. Never commit, paste or upload it.** |
 | `.claude/skills/` | Step-by-step procedures (below). |
 
@@ -85,7 +85,11 @@ expert in their own field (design, measures, statistics) and a beginner with the
   thing, then wait. Do not dump the whole pipeline on them at once.
 
 ## Platform notes
-- Windows: Git Bash and PowerShell both work; `node` runs the tools. Paths with spaces need quotes.
+- Windows and macOS: `node` runs every tool the same way; use forward slashes in paths; paths with spaces need quotes.
+- Windows: Git Bash and PowerShell both work.
+- macOS: the shell is zsh (Terminal app or VS Code's terminal). Git comes with Apple's Command Line Tools (`xcode-select --install`).
+  `unzip` is available; `pdftotext` is not (use the pdf skill; or, if the researcher has Homebrew, `brew install poppler` with their OK).
+  Give the researcher Mac keys: Cmd+R reload, Ctrl+Cmd+F full screen, Cmd+Option+J Chrome's console. Safari is not used for tests and not tested for sessions: recommend Chrome or Edge.
 - Word files: unzip `word/document.xml` to read; do not overwrite a researcher's `.docx`: make a copy, or write Markdown next to it.
   Skill `docx` or `pdf` (if available) can read/produce Word/PDF.
-- Chrome/Edge are used headless for tests (`CHROME` env var overrides the path).
+- Chrome/Edge are used headless for tests: `node tools/find-browser.js` shows which one (the `CHROME` environment variable overrides it).

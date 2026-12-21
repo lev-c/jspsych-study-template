@@ -12,15 +12,9 @@ const fs = require("fs"), os = require("os"), path = require("path");
 const { pathToFileURL } = require("url");
 
 if (typeof WebSocket === "undefined") { console.error("This tool needs Node.js 22 or newer (node -v)."); process.exit(2); }
-const CHROME = process.env.CHROME || [
-  "C:/Program Files/Google/Chrome/Application/chrome.exe",
-  "C:/Program Files (x86)/Google/Chrome/Application/chrome.exe",
-  "C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe",
-  "C:/Program Files/Microsoft/Edge/Application/msedge.exe",
-  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
-  "/usr/bin/google-chrome", "/usr/bin/chromium", "/usr/bin/chromium-browser",
-].find((p) => fs.existsSync(p));
-if (!CHROME) { console.error("No Chrome/Edge found. Set the CHROME environment variable to its path."); process.exit(2); }
+const { findBrowser, NOT_FOUND } = require("./find-browser.js");
+const CHROME = findBrowser();
+if (!CHROME) { console.error(NOT_FOUND); process.exit(2); }
 
 const VIEW = { width: 1366, height: 657 }; // a 1366x768 laptop screen minus the browser's toolbars
 const root = path.resolve(__dirname, "..");

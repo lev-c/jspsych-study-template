@@ -252,7 +252,7 @@
       const redirect = USE_DATAPIPE && CONFIG.completionUrl;
       display.innerHTML = `<div class="text"><p>${M.ui.thanks}</p>` +
         (LOCAL_RUN ? `<p>${M.ui.localDone}</p><p class='hint'>(For the experimenter: data saved as ${fileName} in the browser's download folder. ` +
-          "Reload the page (F5) for the next participant.)</p>" : "") +
+          "Reload the page (F5; on a Mac Cmd+R) for the next participant.)</p>" : "") +
         (TEST_MODE ? "<p class='hint'>(Local test mode: a data file has been downloaded.)</p>" : "") +
         (redirect ? `<p>${M.ui.redirecting}</p>` : "") + `</div>`;
       if (redirect) setTimeout(() => { window.location.href = CONFIG.completionUrl; }, CONFIG.redirectDelayMs);

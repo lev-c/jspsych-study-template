@@ -2,7 +2,7 @@
 
 | Problem | Likely cause / what to do |
 |---|---|
-| Blank page when opening the study | A JavaScript error. Open the browser console (F12 -> Console) and give Claude the red message. Opening `index.html` directly from the folder works for simulation but use `node tools/serve.js` for normal checks |
+| Blank page when opening the study | A JavaScript error. Open the browser console (F12, on a Mac Cmd+Option+J -> Console) and give Claude the red message. Opening `index.html` directly from the folder works for simulation but use `node tools/serve.js` for normal checks |
 | "The study could not be started" | DataPipe could not assign a condition: wrong experiment ID, DataPipe experiment not accepting new data or condition assignment off, or no internet. Check the dashboard |
 | "Your responses could not be saved" | DataPipe upload failed: Google Drive not connected/full or access revoked, validation (CSV not allowed), file too large, or experiment inactive |
 | Study works locally but not online | Changes are not pushed to GitHub yet, Vercel Root Directory is not `study`, or the newest deployment is not "Ready". Check GitHub shows your commit on `main`, then Vercel's Deployments tab and its log |

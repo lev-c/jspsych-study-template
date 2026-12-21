@@ -1,6 +1,6 @@
 // Combines all participant CSV files in data/raw/ into one file: data/all_rows.csv (one row per screen).
 //   node tools/combine-data.js
-// Download the files from your DataPipe storage (Google Drive) into data/raw/ first.
+// Put the files into data/raw/ first (online: downloaded from DataPipe's Google Drive folder; in person: copied from the session computers).
 // data/ is excluded from git: participant data must never be committed or uploaded to GitHub.
 const fs = require("fs"), path = require("path");
 const dir = path.resolve(__dirname, "..", "data", "raw");
