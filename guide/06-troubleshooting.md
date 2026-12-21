@@ -16,6 +16,9 @@
 | Vercel blocks the deployment (commit author) | The git identity does not match your GitHub/Vercel account: `git config user.email` in the project, then ask Claude to re-author the commit and push again |
 | Vercel preview address asks me to log in | Normal for preview (branch / pull request) addresses; log in to Vercel. The production address must not ask |
 | I pushed a mistake to `main` | Vercel -> Deployments -> choose the last good deployment -> Promote to Production; then ask Claude to revert the commit |
+| In person: no data file after a session | The participant did not reach the last screen (only completed sessions are saved), or the browser asks where to save files: turn off "Ask where to save each file" in the browser's download settings and check the download folder (see Claude's `local-study` procedure) |
+| In person: the start screen refuses the participant number | With assignment by participant number it must be a whole number from 1 up |
+| In person: a yellow "Test mode" label appears | The address ends with `?test`: open `index.html` without it for real sessions |
 | Participant complains of a problem | Pause the Prolific study, ask them for details (browser, screenshot of the error), check the data file; never ask for passwords |
 
 ## Last resort

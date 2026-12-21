@@ -5,10 +5,10 @@
 **State:** Template, not started.   **Last updated:** (date)
 
 ## Study in one paragraph
-(Research question, design, sample, platform: filled in by the `start-study` skill.)
+(Research question, design, sample, setting (online or in person) and recruitment: filled in by the `start-study` skill.)
 
 ## People and contacts
-(Researcher, supervisor(s), collaborators; who is the Prolific account holder; who owns the GitHub / Vercel / DataPipe accounts.)
+(Researcher, supervisor(s), collaborators. Online: who owns the GitHub / Vercel / DataPipe / Prolific accounts. In person: who runs the sessions.)
 
 ## Design (authoritative summary)
 - Factors (between / within):
@@ -17,6 +17,8 @@
 - Sample and exclusions:
 
 ## Accounts and links
+Setting: (online / in person). Keep only the rows that apply.
+
 | Item | Value / status |
 |---|---|
 | GitHub repository | (not created) |
@@ -24,6 +26,7 @@
 | DataPipe experiment ID (pilot) | (none) |
 | DataPipe experiment ID (main) | (none) |
 | Prolific study (pilot / main) | (not created) |
+| In person: session computers, download folder, session log location | (not set up) |
 | Ethics approval (committee, number) | (pending) |
 
 ## Done

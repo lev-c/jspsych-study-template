@@ -13,7 +13,8 @@
 - `Something is wrong on the second screen: <describe or paste a screenshot>.`
 - `Change the wording of item 3 to: "..." in all versions, and re-run the test.`
 - `Explain what you just did in plain words.`
-- `Set up DataPipe with me. I have never used it.`  (Claude guides click by click)
+- `Set up DataPipe with me. I have never used it.`  (online; Claude guides click by click)
+- `We run this study in the lab. Help me set up the lab computers.`  (in person)
 
 ## How to check Claude's work (you are the expert on the content)
 1. **Read the wording on screen**, not in the code: open the study in test mode (ask Claude to start the local server, or run `node tools/serve.js` yourself; then open `http://localhost:8000/?test`). Claude can also show you screenshots of every screen (`node tools/screenshots.js`). Compare against your protocol.
@@ -27,7 +28,7 @@ ask "what will this do?" if unsure.
 
 ## Never
 - Paste passwords, API keys or participant data into the chat. IDs like a DataPipe experiment ID are fine; passwords are not (log in yourself in the browser).
-- Use the live study link without `?test` for "just looking": it collects real data.
+- Use the live study link (online) or the study on a lab computer (in person) without `?test` for "just looking": it collects real data.
 - Edit files in `study/lib/` or `study/js/engine.js` by hand.
 
 ## Saving credit and keeping control

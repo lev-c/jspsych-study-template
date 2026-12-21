@@ -12,10 +12,11 @@ Check at any time which tools are missing: open a terminal in the project folder
    git config --global user.email "the-email-you-use-on-GitHub@example.edu"
    ```
 5. **Google Chrome** (or Edge): used for testing. https://www.google.com/chrome
-6. *(Optional, makes publishing easier)* **GitHub CLI**: https://cli.github.com, then `gh auth login`.
+6. *(Optional, online studies: makes publishing easier)* **GitHub CLI**: https://cli.github.com, then `gh auth login`.
    The GitHub CLI lets Claude create the repository for you; without it you create it on github.com (Claude tells you what to click). You do **not** need the Vercel CLI: Vercel publishes from GitHub by itself ([04-github-and-vercel.md](04-github-and-vercel.md)); it is only needed if you want Claude to publish directly to Vercel.
 
-Then read [02-working-with-claude.md](02-working-with-claude.md), and look at [03-accounts.md](03-accounts.md) early: create the accounts in good time (Prolific funding and ethics approval can take days).
+Then read [02-working-with-claude.md](02-working-with-claude.md), and look at [03-accounts.md](03-accounts.md) early: for an online study create the accounts in good time (Prolific funding and ethics approval can take days).
+The lab computers of an in-person study need only Chrome or Edge.
 
 ## Open your project
 

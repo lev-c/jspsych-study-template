@@ -10,8 +10,9 @@
 #jspsych-survey-likert-form .jspsych-survey-likert-opts { padding-bottom: 8px; }
 
 /* Test mode only: condition picker before the study, and a small label during it */
-.test-picker { max-width: 720px; margin: 40px auto; text-align: left; font-size: 16px; }
-.test-picker p { color: #555; }
+.test-picker, .local-start { font-family: "Open Sans", Arial, sans-serif; max-width: 720px; margin: 40px auto; text-align: left; font-size: 16px; }
+.test-picker p, .local-start p { color: #555; }
+.local-start input { font-size: 18px; padding: 4px 8px; margin: 8px 0 16px; width: 240px; }
 .test-picker-option { display: block; width: 100%; text-align: left; margin: 0 0 8px; white-space: normal; }
 .test-badge {
   position: fixed; right: 8px; top: 8px; z-index: 1000;

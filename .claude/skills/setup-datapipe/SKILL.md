@@ -1,9 +1,13 @@
 ---
 name: setup-datapipe
-description: Guide the researcher through setting up DataPipe (pipe.jspsych.org), which saves the study's data files, and wire the experiment ID into the study. Use when the study needs to save data online or the researcher asks about DataPipe/data storage/condition assignment.
+description: Online studies - guide the researcher through setting up DataPipe (pipe.jspsych.org), which saves the study's data files and assigns conditions, and wire the experiment ID into the study. Use when an online study needs to save data, or the researcher asks about DataPipe, online data storage or online condition assignment. Not needed for in-person studies (local-study).
 ---
 
 # DataPipe setup
+
+Only for online studies (`setting: "online"`). In-person studies save files on the session computer instead (`local-study`). DataPipe is the
+recommended way for an online study to save data; if the researcher wants another (own server, JATOS, Pavlovia), that needs changes to `engine.js`:
+explain the work and ask first.
 
 DataPipe is a free service from the jsPsych team that receives each participant's finished data file from the browser and writes it to the researcher's **university Google Drive**, and also hands out conditions in rotation. The researcher does the clicks; you guide one step at a time and
 verify the result. Dashboard options change over time: if the screen differs from these steps, follow the screen and tell the researcher.

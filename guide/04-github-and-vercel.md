@@ -1,5 +1,7 @@
 # 04 GitHub and Vercel: how your study goes online
 
+> Online studies only. In-person studies run from the `study` folder on the lab computers; Claude's `local-study` procedure covers them.
+
 **The recommended way: Vercel watches your GitHub repository. When a new version arrives on GitHub, Vercel publishes it automatically.**
 Claude edits files on your computer; **you** approve the commit and push to GitHub; Vercel does the rest.
 

@@ -1,9 +1,14 @@
 ---
 name: setup-prolific
-description: Create and configure the Prolific study (screening, link with participant ID, completion redirect, payment, time) and connect it to the study site. Use when the researcher wants to recruit through Prolific, pilot or launch on Prolific, or fix participant ID / completion problems.
+description: Create and configure the Prolific study (screening, link with participant ID, completion redirect, payment, time) and connect it to the study site. Use when the researcher wants to recruit through Prolific, pilot or launch on Prolific, or fix participant ID / completion problems. Prolific is one option for online studies, not a requirement.
 ---
 
 # Prolific setup
+
+Only when the researcher recruits through Prolific (the recommended platform for online studies; the engine reads its IDs automatically).
+Other sources work too: a participant pool (e.g. SONA), a mailing list or another panel gets the plain study link; add `?pid=<their ID>` if the platform
+can insert an ID into the link, and set `completionUrl` if it gives a fixed return link. A return link that must contain the participant's ID needs a
+small change to `engine.js`: ask first. In-person studies need no recruitment platform in the study (`local-study`).
 
 The researcher does the clicks in app.prolific.com (a researcher account with funds is needed); you prepare the texts and values and verify the wiring.
 Prolific's interface and policies change: check their current help pages (researcher help center) for payment minimums, attention-check/rejection

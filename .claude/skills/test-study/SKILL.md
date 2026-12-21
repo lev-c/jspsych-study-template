@@ -11,12 +11,12 @@ description: Test the study: automated simulation of every condition, visual wal
    answers trigger it: check those by hand.
 3. **Walk through** at least one condition per between-subjects cell yourself or with the researcher in test mode (`?test&seq=N`). Look at: wording vs. protocol, bolding,
    button labels, screen order, progress bar, layout at 1366x768, the conditional screens, validation messages (try submitting an empty answer),
-   the consent "No" path, and the thank-you screen. The researcher's own look in a real browser is the final check.
+   the consent "No" path, and the thank-you screen. In person (`setting: "local"`): also one session without `?test` (start screen, participant number, end screen, file). The researcher's own look in a real browser is the final check.
    (Do not rely on `?simulate=visual`: jsPsych's survey-likert plugin cannot click through pages whose questions have names.)
 4. **Compare versions:** diff the texts of conditions that should differ only in the manipulation.
 5. **Data file:** run test mode to the end (a CSV downloads). Open it: one row per screen, every answer in its own column, factor columns correct,
    no `undefined`/empty where a value is expected. Compare with `materials/data-dictionary.md`.
 6. **Timing:** time a careful read-through and compute `time_elapsed` from the CSV; compare with the time promised in consent and on Prolific.
-7. **Live end-to-end (after DataPipe + Vercel are set up, see `go-live`):** one real run on the live URL with `?seq=1&pid=LIVETEST-delete-me`, confirm
-   the file appears in the Drive folder, then delete it.
+7. **End-to-end where it will run.** Online (after DataPipe and the site are set up, see `go-live`): one real run on the live URL with
+   `?seq=1&pid=LIVETEST-delete-me`, confirm the file appears in the Drive folder, then delete it. In person: the dry run on every session computer (`local-study`).
 8. Report what you tested, what passed, what you did not test. Update `PROJECT_STATUS.md`.

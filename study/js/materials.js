@@ -10,12 +10,14 @@ const MATERIALS = (() => {
   const b = (t) => `<strong>${t}</strong>`;
 
   // --------------------------------------------------------------------------- generic interface messages
+  // Adapt the mentions of Prolific to how participants are recruited; in a local (in-person) study, remove them.
   const ui = {
     continue: "Continue",
     finish: "Finish",
     progress: "Progress",
     saving: "Saving your responses. Please do not close this page.",
     thanks: "You have completed the study. Thank you for taking part!",
+    localDone: "Please let the experimenter know that you have finished.", // local (in-person) studies only
     redirecting: "You will now be redirected to Prolific.",
     declined: "<p>You chose not to take part. Thank you for your time. You can close this window now " +
               "(on Prolific, please return your submission).</p>",

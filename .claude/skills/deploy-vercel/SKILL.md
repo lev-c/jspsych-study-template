@@ -1,9 +1,13 @@
 ---
 name: deploy-vercel
-description: Put the study online and publish changes. Vercel is connected to the researcher's GitHub repository and deploys automatically on every push; this skill creates the repository, guides the one-time Vercel connection, and handles every later "deploy" as commit + push. Use when the researcher wants to publish/host/deploy/update the live study or a deployment fails.
+description: Online studies - put the study online and publish changes. Vercel is connected to the researcher's GitHub repository and deploys automatically on every push; this skill creates the repository, guides the one-time Vercel connection, and handles every later "deploy" as commit + push. Use when the researcher wants to publish/host/deploy/update the live study or a deployment fails. Not needed for in-person studies (local-study).
 ---
 
 # Deploy = push to GitHub (Vercel does the rest)
+
+Only for online studies. In-person studies run from the `study/` folder on the session computers (`local-study`); there GitHub is optional, as a version history.
+GitHub + Vercel is the recommended host. Any static host can serve the `study/` folder (GitHub Pages, Netlify, university web space); if the researcher
+prefers one, help with that instead: the study needs no build step, only the files of `study/` at the site's root, and DataPipe works from any address.
 
 `study/` is a static website (no build step). **Vercel watches the GitHub repository and publishes automatically**: a push or merge to the production
 branch (`main`) updates the live site; pushes to other branches and pull requests get preview URLs. This is the recommended route: always offer it first.

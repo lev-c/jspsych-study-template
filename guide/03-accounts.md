@@ -1,6 +1,9 @@
 # 03 Accounts you need
 
-Create these early. The researcher (or the lab) should own them, not a student who will leave. Never share passwords with Claude: you log in yourself.
+**In-person studies:** none of the accounts below, only ethics approval and a safe place for the data (institutional storage). GitHub is optional, as a
+history of your study files.
+
+**Online studies:** create these early (this is the route the template is ready for; Claude can help with other platforms). The researcher (or the lab) should own them, not a student who will leave. Never share passwords with Claude: you log in yourself.
 
 | Account | Where | Notes |
 |---|---|---|

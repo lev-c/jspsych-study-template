@@ -14,7 +14,7 @@ Claude uses this checklist to find gaps in your protocol (the `start-study` step
 - The resulting list of conditions (the template turns every combination into one numbered condition).
 
 ## 3. Participants
-- Population, platform (Prolific?), country, age, language, device (desktop only?), target N analyzed and N recruited, payment, expected duration.
+- Population, setting (online or in person) and recruitment (Prolific? participant pool?), country, age, language, device (desktop only?), target N analyzed and N recruited, payment, expected duration.
 - Exclusion rules (operational: "failed attention check item", "age outside ...", "incomplete").
 
 ## 4. Materials: exact wording
@@ -41,5 +41,5 @@ which screens appear only in some conditions or only in the pilot. Fixed or rand
 - Which variables you need in the data file, the planned models/tests, effect sizes, alpha, and how exclusions are applied.
 
 ## 8. Practicalities
-- Ethics approval (committee, number, status), contact persons, data storage place and retention, who owns the accounts
-  (GitHub, Vercel, DataPipe, Prolific), planned dates, whether a pilot is planned and how large.
+- Ethics approval (committee, number, status), contact persons, data storage place and retention, online: who owns the accounts
+  (GitHub, Vercel, DataPipe, Prolific); in person: which computers, who runs the sessions; planned dates, whether a pilot is planned and how large.
